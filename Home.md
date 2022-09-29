@@ -19,4 +19,4 @@ TODO
 
 ### Assignment 3
 
-TODO
+Read through assignment requirement and specification [here](https://github.com/hadrihl/onestopgroceries/issues/4). In this assignment, we are required to develop a role-based authorization. 
