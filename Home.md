@@ -29,7 +29,7 @@ A `user` can have more than one role, and a `role` can be assigned to one or mor
 
 *  `ADD_STORE` - user can add/delete the store
 
-### Create an entity
+### Create an entity classes
 
 Creating a `User` entity and `Role` entity as follow. A `user` entity has a set of Roles, but the `role` does not have any references of `User`. That means updating a `User` object would not change the associated `Role` objects. 
 
@@ -73,8 +73,25 @@ public class Role {
         // Getters and Setters
 ```
 
+Create Tables
+
+the `users` table store credentials and the `roles` table stores authorities (rights). The entity relationship between `users` and `roles` is many-to-many. A user can have one or more roles, and a role can be assigned to one or more users. Therefore we need intermediate table `user_roles` to realize many-to-many association. 
 
 ```sql
+create table `users` (
+    id int not null auto_increment,
+    email varchar(255) not null,
+    username varchar(255) not null,
+    password varchar(64) not null,
+    primary key (id)
+);
+
+create table `roles` (
+    id int not null auto_increment,
+    name varchar(255) not null,
+    primary key (id)
+);
+
 create table `user_roles` (
     user_id int not null,
     role_id int not null,
@@ -84,3 +101,47 @@ create table `user_roles` (
     constraint `user_fk` foreign key (`user_id`) references `users` (`id`)
 );
 ```
+
+### Create a Repository
+
+```java
+/* file: UserRepository.java */
+public interface UserRepository extends JpaRepository<User, Integer> {
+
+}
+
+/* file: RoleRepository.java */
+public interface RoleRepository extends JpaRepository<Role, Integer> {
+
+}
+```
+
+### Create Unit Test - Creating Roles
+
+Let us develop simple test class for persisting `role` objects:
+
+```java
+@DataJpaTest
+@AutoConfigureTestDatabase(replace = Replace.NONE)
+@Rollback(false)
+public class UserRepositoryTest {
+	
+	@Autowired private RoleRepository repo;
+	
+	@Test
+	public void testCreateRoles() {
+		Role viewStore = new Role("VIEW_STORE");
+		Role addStore = new Role("ADD_STORE");
+		
+		repo.saveAll(List.of(viewStore, addStore));
+		
+		List<Role> list = repo.findAll();
+		assertThat(list.size()).isEqualTo(2);
+	}
+}
+```
+
+Run the `CreateRolesTest` method, now 2 new rows inserted to the roles table, named 'VIEW_STORE` and `ADD_STORE`. 
+
+###
+
