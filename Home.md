@@ -8,3 +8,15 @@ There are three (3) assignments designed for this course. The objective of the a
 ## Background
 
 The Grocery Store - `“One Stop Groceries”` is a popular 24X7 grocery store chain. With popularity of online shopping and take their business to next level they have recently given contract of developing a website for their store.
+
+### Assignment 1
+
+TODO
+
+### Assignment 2
+
+TODO
+
+### Assignment 3
+
+TODO
