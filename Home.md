@@ -33,7 +33,7 @@ A `user` can have more than one role, and a `role` can be assigned to one or mor
 
 *  `ADD_STORE` - user can add/delete the store
 
-### Create an entity classes
+### Create an entity classes for User and Role
 
 Creating a `User` entity and `Role` entity as follow. A `user` entity has a set of Roles, but the `role` does not have any references of `User`. That means updating a `User` object would not change the associated `Role` objects. 
 
