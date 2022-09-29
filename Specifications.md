@@ -3,3 +3,11 @@ The project is generated through [start.spring.io](https://start.spring.io/) Som
 * Spring Boot DevTools
 * MySQL Driver
 * Spring Data JPA
+
+## Assignment 1
+
+TODO
+
+## Assignment 2
+
+TODO
