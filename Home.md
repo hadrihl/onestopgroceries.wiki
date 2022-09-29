@@ -21,7 +21,7 @@ TODO
 
 Read through assignment requirement and specification [here](https://github.com/hadrihl/onestopgroceries/issues/4). 
 
-### Task 1
+### Task 1 - proposed solution
 
 In this assignment 3 - Task 1, we are required to develop a role-based authorization. 
 
