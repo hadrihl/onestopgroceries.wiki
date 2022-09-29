@@ -16,7 +16,7 @@ In this guide, we start of with Task 2, where we build classes and jsp pages.
 ### Config Spring Boot Properties for MySQL
 
 ```conf
-spring.datasource.url=jdbc:mysql://localhost:3306/springboot_login
+spring.datasource.url=jdbc:mysql://localhost:3306/springboot_osg
 spring.datasource.username=root
 spring.datasource.password=mynewpass
 spring.datasource.driver=com.mysql.cj.jdbc.Driver
