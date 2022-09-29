@@ -148,7 +148,7 @@ Run the `CreateRolesTest` method, now 2 new rows inserted to the roles table, na
 To test add roles to users, create a simple class named `UserRepositoryTest` to test adding roles to user. This test below create a new `user`:
 
 ```java
-@Test
+        @Test
 	public void testCreateNewUser() {
 		User admin = new User();
 		admin.setEmail("adm@example.com");
@@ -165,7 +165,7 @@ To test add roles to users, create a simple class named `UserRepositoryTest` to 
 This test add `role` to new user.
 
 ```java
-@Test
+        @Test
 	public void testAddRoleToNewUser() {
 		User user = new User();
 		user.setEmail("hadrihl@example.com");
@@ -185,7 +185,7 @@ This test add `role` to new user.
 The test below add `roles` to existing user:
 
 ```java
-@Test
+        @Test
 	public void testAddRoleToExistingUser() {
 		// get 
 		User user = userRepo.findById(1).get();
