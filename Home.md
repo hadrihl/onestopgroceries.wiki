@@ -19,7 +19,11 @@ TODO
 
 ## Assignment 3
 
-Read through assignment requirement and specification [here](https://github.com/hadrihl/onestopgroceries/issues/4). In this assignment, we are required to develop a role-based authorization. 
+Read through assignment requirement and specification [here](https://github.com/hadrihl/onestopgroceries/issues/4). 
+
+### Task 1
+
+In this assignment 3 - Task 1, we are required to develop a role-based authorization. 
 
 ![user-role-table](https://i.postimg.cc/8P8pT4Rk/user-role-authorization-drawio.png)
 
