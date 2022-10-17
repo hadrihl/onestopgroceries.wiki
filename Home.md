@@ -880,7 +880,7 @@ public class UserDetailsServiceImpl implements UserDetailsService {
 
 ### Configure Spring Security Authentication & Authorization
 
-First create a package for security (in my case `com.example.linkedmein.security`. Then create a `SecurityConfig.java` class. 
+First create a package for security (in my case `com.example.onestopgroceries.security`. Then create a `SecurityConfig.java` class. 
 
 ```java
 @Configuration
