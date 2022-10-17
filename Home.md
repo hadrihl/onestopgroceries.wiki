@@ -880,6 +880,70 @@ public class UserDetailsServiceImpl implements UserDetailsService {
 
 ### Configure Spring Security Authentication & Authorization
 
+First create a package for security (in my case `com.example.linkedmein.security`. Then create a `SecurityConfig.java` class. 
+
+```java
+@Configuration
+@EnableWebSecurity
+public class SecurityConfig {
+	
+	@Bean
+	public UserDetailsService userDetailsService() {
+		return new UserDetailsServiceImpl();
+	}
+	
+	@Bean
+	public BCryptPasswordEncoder passwordEncoder() {
+		return new BCryptPasswordEncoder();
+	}
+	
+	@Bean
+	public DaoAuthenticationProvider authenticationProvider() {
+		DaoAuthenticationProvider auth = new DaoAuthenticationProvider();
+		
+		auth.setUserDetailsService(userDetailsService());
+		auth.setPasswordEncoder(passwordEncoder());
+		
+		return auth;
+	}
+	
+	@Bean
+	public SecurityFilterChain configure(HttpSecurity http) throws Exception {
+		
+		http
+			.authorizeHttpRequests()
+				.antMatchers(HttpMethod.GET, "/").permitAll()
+				.antMatchers(HttpMethod.GET, "/assets/**").permitAll()
+				.antMatchers(HttpMethod.GET, "/about").permitAll()
+				.antMatchers(HttpMethod.GET, "/contact").permitAll()
+				.antMatchers(HttpMethod.GET, "/signup").permitAll()
+				.antMatchers(HttpMethod.POST, "/process_signup").permitAll()
+				.antMatchers(HttpMethod.GET, "/verify").permitAll()
+				.antMatchers(HttpMethod.GET, "/forgot_password").permitAll()
+				.antMatchers(HttpMethod.POST, "/forgot_password").permitAll()
+				.antMatchers(HttpMethod.GET, "/reset_password").permitAll()
+				.antMatchers(HttpMethod.POST, "/reset_password").permitAll()
+				.antMatchers(HttpMethod.GET, "/reset_success").permitAll()
+				.antMatchers(HttpMethod.GET, "/dashboard").permitAll()
+				.antMatchers(HttpMethod.GET, "/profile").permitAll()
+				.antMatchers(HttpMethod.POST, "/profile").permitAll()
+				.anyRequest().authenticated()
+				.and()
+			.formLogin()
+				.loginPage("/signin")
+				.loginProcessingUrl("/login")
+				.usernameParameter("email")
+				.defaultSuccessUrl("/dashboard")
+				.permitAll()
+				.and()
+			.logout()
+				.invalidateHttpSession(true)
+				.permitAll();
+		
+		return http.build();
+	}
+}
+```
 
 
 
