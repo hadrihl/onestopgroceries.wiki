@@ -42,7 +42,7 @@ Administrators should be able to perform the following functions in the portal
 * About Us Page
 * Contact Us Page
 
-### Project Scope
+### Project Scope - Part 1
 
 The scope of this project is to create a testing plan and strategy to appreciate the requirements for
 implementing RBT as a system testing methodology clearly and concisely.
@@ -56,3 +56,14 @@ The document portfolio may include:
 5. Design suitable RBT cycle content and prioritize further test cycles
 6. Communicate the details of the strategy and test planning to the key stakeholders with proper
 justifications
+
+### Project Scope - Part 2
+
+The scope of this project is to execute the risk-based test plan and evaluate with its associated outcomes
+The document portfolio may include:
+
+1. Execute the risk-based test pan and log the test results
+1. Modify the risk-based test procedure with the reasons
+1. Evaluate the effectiveness of the RBT strategy and assess the security testing cycles
+1. Evaluate the testing strategies and compare its pro and cons
+1. Assess the importance and environment suitability and examine the test heuristics are identified with proper justification
