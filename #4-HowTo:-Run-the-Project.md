@@ -123,7 +123,7 @@ You may now login with dummy accounts (`admin@example.com` or `hadrihl@example.c
 
 ### Add new localities to store
 
-![localities](https://i.postimg.cc/VkYh6nwx/ezgif-com-video-to-gif-3.gif)
+![localities](https://i.postimg.cc/wThhrGCz/ezgif-com-video-to-gif-4.gif)
 
 
 
