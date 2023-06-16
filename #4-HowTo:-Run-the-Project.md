@@ -121,6 +121,11 @@ You may now login with dummy accounts (`admin@example.com` or `hadrihl@example.c
 ![login](https://i.postimg.cc/Hx0BG45x/login.gif)
 
 
+### Add new localities to store
+
+![add-localities](https://i.postimg.cc/VkYh6nwx/ezgif-com-video-to-gif-3.gif)
+
+
 
 
 
